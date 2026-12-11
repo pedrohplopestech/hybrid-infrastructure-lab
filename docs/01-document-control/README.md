@@ -32,28 +32,29 @@ O documento será submetido a revisões técnicas conforme o desenvolvimento do 
 
 | Responsabilidade | Responsável | Status |
 |---|---|---|
-| Elaboração | Autor do projeto | Em andamento |
-| Revisão técnica | A definir | Pendente |
-| Aprovação arquitetural | A definir | Pendente |
+| Elaboração | Pedro Henrique Pereira Lopes | Em andamento |
+| Revisão técnica | Pedro Henrique Pereira Lopes | Pendente |
+| Aprovação arquitetural | Pedro Henrique Pereira Lopes | Pendente |
 
 ## 5. Classificação do Conteúdo
 
 A documentação será disponibilizada publicamente como parte do portfólio técnico do projeto.
 
-Informações sensíveis, credenciais, chaves privadas, endereços públicos pessoais e dados que possam comprometer a segurança da infraestrutura não deverão ser publicados.
+Informações sensíveis, credenciais, chaves privadas, endereços públicos pessoais e dados que possam comprometer a segurança da infraestrutura não estão publicadas e nem deverão ser.
 
-## 6. Controle de Maturidade
 
-A documentação deverá identificar claramente a situação de cada componente arquitetural:
+## 6. Escopo de Aplicação do Documento
 
-- **Planejado:** definido conceitualmente, ainda não implementado.
-- **Em implementação:** configuração ou implantação em andamento.
-- **Implementado:** recurso implantado, mas ainda sem validação completa.
-- **Validado:** funcionamento comprovado por testes e evidências.
+Este documento estabelece as diretrizes arquiteturais de alto nível
+do Hybrid Infrastructure Lab.
 
-Essas classificações deverão ser utilizadas ao longo de toda a documentação para garantir transparência e rastreabilidade técnica.
+Seu conteúdo servirá como referência para o desenvolvimento
+dos documentos técnicos complementares, configurações,
+procedimentos de implantação e validações da infraestrutura.
+
+O HLD não substitui os documentos de projeto detalhado (LLD)
+nem os procedimentos operacionais (Runbooks).
 
 ## 7. Referências
-
 - [GitHub Docs — About repositories](https://docs.github.com/en/repositories)
 - [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
